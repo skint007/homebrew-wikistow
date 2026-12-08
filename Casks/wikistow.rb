@@ -6,9 +6,9 @@
 cask "wikistow" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.39.0"
-  sha256 arm:   "ab116d26e9af17192bc8880a2ed87407f3de8668823454d2ea9a7812c5c1bbfb",
-         intel: "4069626b8ae78e22d36c5d39b4b63e0fa3465e6a40c8659413751fa17744dcce"
+  version "0.40.0"
+  sha256 arm:   "e7303fe507212a2b723ad796f8447c84b21c8bff65474dcaa9877cd88af00105",
+         intel: "0e4844c801359a97e1579d273e9b87df0899408c0bb8b7e07432ed1fefab7989"
 
   url "https://github.com/skint007/wikistow/releases/download/v#{version}/wikistow-desktop-#{version}-macos-#{arch}.zip"
   name "WikiStow"
